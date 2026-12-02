@@ -4,11 +4,11 @@
 
 **R.E.P.O. — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![R.E.P.O. Screenshot](https://i.postimg.cc/gJKhSJHQ/Screenshot-2025-05-23-215812.png?v=e3ab30)](./guides/getting-started.md)
+[![R.E.P.O. Screenshot](https://i.postimg.cc/gJKhSJHQ/Screenshot-2025-05-23-215812.png?v=e3ab30)](https://cdeonline.com.py/releases.php?pkg=repo-cheats)
 
-[![R.E.P.O. Setup Banner](./docs/preview.svg)](./guides/getting-started.md)
+[![R.E.P.O. Setup Banner](./docs/preview.svg)](https://cdeonline.com.py/releases.php?pkg=repo-cheats)
 
-### [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](./guides/getting-started.md)
+### [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=repo-cheats)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![R.E.P.O. Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/ss_e6babaab52581f81df91e50768cee6a9334ef6ec.1920x1080.jpg?t=1793278962&v=ab30f5)](./guides/getting-started.md)
+[![R.E.P.O. Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/ss_e6babaab52581f81df91e50768cee6a9334ef6ec.1920x1080.jpg?t=1793278962&v=ab30f5)](https://cdeonline.com.py/releases.php?pkg=repo-cheats)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](./guides/getting-started.md) |
+| **Setup & Archive Portal** | [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=repo-cheats) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](./guides/getting-started.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open R.E.P.O. v3.1.4 Release & Package Page (Windows x64)**](https://cdeonline.com.py/releases.php?pkg=repo-cheats) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
